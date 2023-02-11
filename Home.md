@@ -17,7 +17,7 @@ William Boytinck->[Will-Boytinck](https://github.com/Will-Boytinck)
 
 ---
 ## Preparation == Project Part 2
- Product Backlog[0]
+ [Product Backlog[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog)
 
  UI MockUp Design[0]
 
@@ -36,7 +36,7 @@ Prototype Code-Base[0]
 
 Code Documentation[0]
 
-Product Backlog[1]
+[Product Backlog[1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog)
 
 Sprint Planning & Reviews[0]
 
@@ -61,7 +61,7 @@ Prototype Code-Base[n-1]
 
 Code Documentation[n-1]
 
-Product Backlog[n-1]
+[Product Backlog[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog)
 
 Sprint Planning & Reviews[n-1]
 
