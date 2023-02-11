@@ -1,0 +1,1 @@
+[CRC-CARDS](https://github.com/CMPUT301W23T23/QRAPP/wiki/CRC-Cards)
