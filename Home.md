@@ -37,7 +37,7 @@ Code Documentation[0]
 
 [Product Backlog[1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog)
 
-Sprint Planning & Reviews[0]
+[Sprint Planning & Reviews[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/SPRINTs)
 
 UML Diagram[0]
 
@@ -62,7 +62,7 @@ Code Documentation[n-1]
 
 [Product Backlog[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog)
 
-Sprint Planning & Reviews[n-1]
+[Sprint Planning & Reviews[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/SPRINTs)
 
 UML Diagram[n-1]
 
