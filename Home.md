@@ -39,7 +39,7 @@ Code Documentation[0]
 
 [Sprint Planning & Reviews[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/SPRINTs)
 
-UML Diagram[0]
+[UML Diagram[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UML)
 
 [UI MockUp Design[1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UI-MockUp-Design)
 
@@ -64,7 +64,7 @@ Code Documentation[n-1]
 
 [Sprint Planning & Reviews[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/SPRINTs)
 
-UML Diagram[n-1]
+[UML Diagram[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UML)
 
 [UI MockUp Design[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UI-MockUp-Design)
 
