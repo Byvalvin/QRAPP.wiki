@@ -54,7 +54,7 @@ Git Updated
 ---
 ## Finale == Project Part 4
 
-Feedback(Part 3)
+[Feedback(Part 3)](https://github.com/CMPUT301W23T23/QRAPP/wiki/Feedback)
 
 Prototype Code-Base[n-1]
 
