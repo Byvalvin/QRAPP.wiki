@@ -23,7 +23,7 @@ William Boytinck->[Will-Boytinck](https://github.com/Will-Boytinck)
 
  [StoryBoard Sequences[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Storyboarding)
  
- CRC-Cards
+ [CRC-Cards](https://github.com/CMPUT301W23T23/QRAPP/wiki/CRC-Cards)
 
  Git Updated
 
