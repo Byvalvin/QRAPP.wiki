@@ -1,1 +1,0 @@
-Anticipated Classes, their responsibilities and their collaborators
