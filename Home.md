@@ -28,7 +28,7 @@ William Boytinck->[Will-Boytinck](https://github.com/Will-Boytinck)
  Git Updated
 
 ---
-## 1/2-way Checkpoint==Project Part 3
+## 1/2-way==Project Part 3
 
 Feedback(Part 2)
 
