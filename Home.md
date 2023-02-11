@@ -21,7 +21,7 @@ William Boytinck->[Will-Boytinck](https://github.com/Will-Boytinck)
 
  [UI MockUp Design[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UI-MockUp-Design)
 
- StoryBoard Sequences[0]
+ [StoryBoard Sequences[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Storyboarding)
  
  CRC-Cards
 
@@ -44,7 +44,7 @@ UML Diagram[0]
 
 [UI MockUp Design[1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UI-MockUp-Design)
 
-StoryBoard Sequence[0]
+[StoryBoard Sequences[1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Storyboarding)
 
 Test Cases[0]
 
@@ -69,7 +69,7 @@ UML Diagram[n-1]
 
 [UI MockUp Design[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UI-MockUp-Design)
 
-StoryBoard Sequence[n-1]
+[StoryBoard Sequences[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Storyboarding)
 
 Test Cases[n-1]
 
