@@ -14,14 +14,71 @@ James Laidlaw->[James-Laidlaw](https://github.com/James-Laidlaw)
 William Boytinck->[Will-Boytinck](https://github.com/Will-Boytinck)
 
 
-### Project Part 2---Preparation
-Product Backlog
 
-UI MockUp Design
+---
+## Preparation==Project Part 2
+ Product Backlog
 
-StoryBoard Sequences
+ UI MockUp Design
 
-Object-Oriented Analysis
+ StoryBoard Sequences
+ 
+ CRC-Cards
+
+ Git Updated
+
+---
+## 1/2-way Checkpoint==Project Part 3
+
+Feedback(Part 2)
+
+Prototype Code-Base
+
+Code Documentation
+
+Product Backlog(update)
+
+Sprint Planning & Reviews
+
+UML Diagram
+
+UI MockUp Design(update)
+
+StoryBoard Sequence(update)
+
+Test Cases
+
+Prototype Demo
+
+Git Updated
+
+---
+## Finale==Project Part 4
+
+Feedback(Part 3)
+
+Prototype Code-Base
+
+Code Documentation
+
+Product Backlog(update)
+
+Sprint Planning & Reviews
+
+UML Diagram
+
+UI MockUp Design(update)
+
+StoryBoard Sequence(update)
+
+Test Cases
+
+Prototype Demo
+
+Git Updated
+
+
+
 
 
 
