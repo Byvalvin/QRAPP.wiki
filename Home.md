@@ -31,7 +31,7 @@ William Boytinck->[Will-Boytinck](https://github.com/Will-Boytinck)
 ## (1/2)-way == Project Part 3
 [Feedback(Part 2)](https://github.com/CMPUT301W23T23/QRAPP/wiki/Feedback)
 
-[Prototype Code-Base[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping)
+Prototype Code-Base[0]
 
 Code Documentation[0]
 
