@@ -47,7 +47,7 @@ Code Documentation[0]
 
 Test Cases[0]
 
-Prototype Demo[0]
+[Prototype Demo[0]](www.google.com)
 
 Git Updated
 
