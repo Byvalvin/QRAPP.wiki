@@ -47,7 +47,7 @@ Code Documentation[0]
 
 Test Cases[0]
 
-[Prototype Demo[0]](www.google.com)
+[Prototype Demo[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping)
 
 Git Updated
 
