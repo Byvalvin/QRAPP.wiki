@@ -1,3 +1,1 @@
-
-**Minutes:**
-* TODO - retroactive minutes for wednesday feb 8
+THE FRONT PAGE OF QRAPP
