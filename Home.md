@@ -19,7 +19,7 @@ William Boytinck->[Will-Boytinck](https://github.com/Will-Boytinck)
 ## Preparation == Project Part 2
  [Product Backlog[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog)
 
- UI MockUp Design[0]
+ [UI MockUp Design[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UI-MockUp-Design)
 
  StoryBoard Sequences[0]
  
@@ -42,7 +42,7 @@ Sprint Planning & Reviews[0]
 
 UML Diagram[0]
 
-UI MockUp Design[0]
+[UI MockUp Design[1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UI-MockUp-Design)
 
 StoryBoard Sequence[0]
 
@@ -67,7 +67,7 @@ Sprint Planning & Reviews[n-1]
 
 UML Diagram[n-1]
 
-UI MockUp Design[n-1]
+[UI MockUp Design[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UI-MockUp-Design)
 
 StoryBoard Sequence[n-1]
 
