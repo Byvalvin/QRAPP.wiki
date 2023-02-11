@@ -16,7 +16,7 @@ William Boytinck->[Will-Boytinck](https://github.com/Will-Boytinck)
 
 
 ---
-## Preparation==Project Part 2
+## Preparation == Project Part 2
  Product Backlog[0]
 
  UI MockUp Design[0]
