@@ -28,7 +28,7 @@ William Boytinck->[Will-Boytinck](https://github.com/Will-Boytinck)
  Git Updated
 
 ---
-## Half-way == Project Part 3
+## (1/2)-way == Project Part 3
 
 Feedback(Part 2)
 
@@ -53,7 +53,7 @@ Prototype Demo[0]
 Git Updated
 
 ---
-## Finale==Project Part 4
+## Finale == Project Part 4
 
 Feedback(Part 3)
 
