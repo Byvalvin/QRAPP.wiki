@@ -31,7 +31,7 @@ William Boytinck->[Will-Boytinck](https://github.com/Will-Boytinck)
 ## (1/2)-way == Project Part 3
 [Feedback(Part 2)](https://github.com/CMPUT301W23T23/QRAPP/wiki/Feedback)
 
-Prototype Code-Base[0]
+[Prototype Code-Base[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping)
 
 Code Documentation[0]
 
@@ -56,7 +56,7 @@ Git Updated
 
 Feedback(Part 3)
 
-Prototype Code-Base[n-1]
+[Prototype Code-Base[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping)
 
 Code Documentation[n-1]
 
@@ -72,7 +72,7 @@ UML Diagram[n-1]
 
 Test Cases[n-1]
 
-Prototype Demo[n-1]
+[Prototype Demo[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping)
 
 Git Updated
 
