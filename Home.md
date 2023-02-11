@@ -1,6 +1,6 @@
 # THE FRONT PAGE OF QRAPP
 
-## Team #23
+### Team #23
 Hamza Niaz->[nh987](https://github.com/nh987)
 
 Daniel Asimiakwini->[Byvalvin](https://github.com/Byvalvin)
