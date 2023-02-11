@@ -56,7 +56,7 @@ Git Updated
 
 Feedback(Part 3)
 
-[Prototype Code-Base[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping)
+Prototype Code-Base[n-1]
 
 Code Documentation[n-1]
 
