@@ -3,4 +3,4 @@
 
 ---
 ### Screens and Description
-<img width="2600" alt="Mock Design - QRAPP" src="https://user-images.githubusercontent.com/105598502/218340959-785a23bc-3bd1-4a00-8e3e-0433cf74d8e9.png">
+<img width="2600" alt="Mock Design - QRAPP" src="https://user-images.githubusercontent.com/105598502/218341704-4bc42356-2e56-4c15-9cb3-5dae26b7b720.png">
