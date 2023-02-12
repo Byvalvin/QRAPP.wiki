@@ -39,7 +39,7 @@ Players can see on a map local QR codes that other players have scanned.
 
  [StoryBoard Sequences[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Storyboarding)
  
- [CRC-Cards](https://github.com/CMPUT301W23T23/QRAPP/files/10714783/CRC.Cards.pdf)
+ [CRC-Cards](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Oriented-Design)
 
  Git Updated
 
