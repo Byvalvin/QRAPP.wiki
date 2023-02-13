@@ -4,5 +4,6 @@
 ---
 ### Screens and Description
 <img width="2129" alt="meta-buttons" src="https://user-images.githubusercontent.com/105598502/218360116-f7f80f69-2d51-457f-9d88-530b5b18007b.png">
-<img width="2600" alt="1" src="https://user-images.githubusercontent.com/105598502/218360175-48fd42bd-4314-4138-b04f-637cef9508a0.png">
+<img width="2600" alt="1" src="https://user-images.githubusercontent.com/105598502/218361883-88ed86fb-667d-4d7f-9e3a-408e188fdb6d.png">
 <img width="2600" alt="2" src="https://user-images.githubusercontent.com/105598502/218360574-7a1df311-044c-4840-9d2b-8d555da25d3a.png">
+
