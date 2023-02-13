@@ -5,5 +5,4 @@
  ### [Storyboard Sequence (download)](https://github.com/CMPUT301W23T23/QRAPP/files/10717020/Diagram.-.QRAPP.pdf)
 ---
 
-<img width="3717" alt="Diagram - QRAPP" src="https://user-images.githubusercontent.com/105598502/218332015-ad5ea2be-d932-4a9b-954e-f67fd4f5d7d0.png">
-
+<img width="551" alt="Diagram - QRAPP" src="https://user-images.githubusercontent.com/105598502/218355327-1b3e1c4a-68f8-49c0-ad3f-9244808626ec.png">
