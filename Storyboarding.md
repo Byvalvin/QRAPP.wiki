@@ -2,8 +2,7 @@
 
  ### [Storyboard Sequence (Diagram)](https://www.figma.com/file/ygFhw2AYFjszhoN14FYr1s/Diagram---QRAPP?node-id=115%3A85&t=Py7awua683i6DgtZ-1)-->
 
- ### [Storyboard Sequence (download)](https://github.com/CMPUT301W23T23/QRAPP/files/10718619/Diagram.-.QRAPP.pdf)
+ ### [Storyboard Sequence (download)](https://github.com/CMPUT301W23T23/QRAPP/files/10718625/Diagram.-.QRAPP.pdf)
 ---
 
-<img width="582" alt="Diagram - QRAPP" src="https://user-images.githubusercontent.com/105598502/218369567-25133c0b-fedb-482d-a0a5-99d9ed20bcae.png">
-
+<img width="3717" alt="Diagram - QRAPP" src="https://user-images.githubusercontent.com/105598502/218369873-886d12f9-9f65-4b51-9598-b53b46c4c870.png">
