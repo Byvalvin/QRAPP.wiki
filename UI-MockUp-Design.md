@@ -1,4 +1,4 @@
-### [Mock Design Screens (Figma)](https://www.figma.com/file/s35HuAyK9BkkNEzDptfDGP/Mock-Design---QRAPP?node-id=0%3A1&t=8AcWBz6Sn01vJeVC-1)
+<!--### [Mock Design Screens (Figma)](https://www.figma.com/file/s35HuAyK9BkkNEzDptfDGP/Mock-Design---QRAPP?node-id=0%3A1&t=8AcWBz6Sn01vJeVC-1)-->
 ### [Mock Design Screens (Download)](https://github.com/CMPUT301W23T23/QRAPP/files/10717501/Mock.Design.-.QRAPP.pdf)
 
 ---
