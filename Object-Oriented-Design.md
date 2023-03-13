@@ -1,6 +1,6 @@
 ### [UML Class Diagram](https://github.com/CMPUT301W23T23/QRAPP/wiki/UML)
 ----------------------------------------------------------------------------
-### CRC-Cards
+### [CRC-Cards](https://github.com/CMPUT301W23T23/QRAPP/blob/main/doc/CRC%20Cards.pdf)
 [CRC Cards(download)](https://github.com/CMPUT301W23T23/QRAPP/files/10717528/CRC.Cards.pdf) 
 
 ----------------------------------------------------------------------------
