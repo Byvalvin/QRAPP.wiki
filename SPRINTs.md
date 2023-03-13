@@ -16,7 +16,14 @@ Scan Functionality
 
 Scan->Results->MainFeed
 
+Scan->Results->Picture->MainFeed
+
 Integration of Scan with QRCode Database
+
+Integration of unique name and face of QR Code to QR Code Database(No duplication)
+
+Picture Activity Function
+
 
 
 ## Daniel
@@ -35,6 +42,12 @@ App Databases Creation and Management
 
 MYProfile Activity Layout
 
+MYProfile stats and display live updates
+
+MYProfile -> Player QR Codes
+
+MYProfile -> MainFeed
+
 Integration of MYProfile and Player Database
 
 MYProfile Activity Testing
@@ -47,6 +60,8 @@ MYProfile JavaDoc
 Full-App Design and Layout
 
 App Design Maintenance and Management
+
+Full-App XML creation/editing
 
 
 ## Evan
@@ -72,11 +87,17 @@ Search Fragment JavaDoc
 
 Full-App UML Diagram
 
-Search/Players Page
+Search/Players Layout and Display
+
+Search Player Function
 
 Integration of Search/Players and Player Database
 
 Player Test
 
 Player JavaDoc
+
+Player Profile Layout and Display
+
+Full Search Fragment Functionality & Maintenance
 
