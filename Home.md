@@ -49,7 +49,7 @@ Players can see on a map local QR codes that other players have scanned.
 
 [Prototype Code-Base[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping)
 
-[Code Documentation[0]](https://github.com/CMPUT301W23T23/QRAPP/tree/main/doc/Javadocs)
+[Code Documentation[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Oriented-Design)
 
 [Product Backlog[1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog)
 
