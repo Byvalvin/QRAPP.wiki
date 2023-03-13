@@ -4,7 +4,9 @@ Scan Activity Testing
 
 Scan Activity JavaDoc
 
-Results Activity Test+JavaDoc
+Results Activity Test
+
+Results Activity JavaDoc
 
 Hashing to Unique name and face for QR Codes
 
@@ -61,9 +63,9 @@ Player Login Test
 
 Player Login JavaDoc
 
-Search/QRCode Fragment Test
+Search Fragment Test
 
-Search/QRCode Fragment JavaDoc
+Search Fragment JavaDoc
 
 
 ## Will
@@ -74,7 +76,7 @@ Search/Players Page
 
 Integration of Search/Players and Player Database
 
-Search/QRCode Fragement Test
+Player Test
 
-Search QRCode Fragment JavaDoc
+Player JavaDoc
 
