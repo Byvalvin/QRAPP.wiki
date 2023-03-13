@@ -61,7 +61,7 @@ Code Documentation[0]
 
 [StoryBoard Sequences[1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Storyboarding)
 
-Test Cases[0]
+[Test Cases[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Oriented-Design)
 
 [Demo[0]](https://github.com/orgs/CMPUT301W23T23/projects/3)
 
