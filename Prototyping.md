@@ -1,3 +1,3 @@
-### 1
+### 1. 1/2 Way Prototype
 
-### 2
+### 2. Final Prototype
