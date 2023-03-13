@@ -8,4 +8,4 @@
 ---
 
 <img width="5636" alt="StoryBoard 2 0" src="https://user-images.githubusercontent.com/105598502/224662832-97854150-10db-43fe-886c-750f1fa9772e.png">
-[StoryBoard 2.0.pdf](https://github.com/CMPUT301W23T23/QRAPP/files/10955730/StoryBoard.2.0.pdf)
+
