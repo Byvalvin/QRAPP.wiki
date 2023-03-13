@@ -7,4 +7,5 @@
  ### [Screens and Descriptions](https://github.com/CMPUT301W23T23/QRAPP/wiki/UI-MockUp-Design)
 ---
 
-<img width="3717" alt="Diagram - QRAPP" src="https://user-images.githubusercontent.com/105598502/218369873-886d12f9-9f65-4b51-9598-b53b46c4c870.png">
+<!--<img width="3717" alt="Diagram - QRAPP" src="https://user-images.githubusercontent.com/105598502/218369873-886d12f9-9f65-4b51-9598-b53b46c4c870.png">-->
+<img width="5635" alt="Storyboard 2 0" src="https://user-images.githubusercontent.com/105598502/224650316-a53c636e-c670-4ca6-9677-ad594bcf7d87.png">
