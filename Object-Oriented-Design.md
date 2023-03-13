@@ -2,10 +2,9 @@
 
 [UML_Class_Diagram(download)](https://github.com/CMPUT301W23T23/QRAPP/files/10961812/QRAPP_UML_Class_Diagram.pdf)
 ------------------------------------------------------
-### [CRC-Cards](https://github.com/CMPUT301W23T23/QRAPP/blob/main/doc/CRC%20Cards.pdf)
+#[CRC-Cards](https://github.com/CMPUT301W23T23/QRAPP/blob/main/doc/CRC%20Cards.pdf)
 
-[CRC Cards(download)](https://github.com/CMPUT301W23T23/QRAPP/files/10717528/CRC.Cards.pdf) 
--------------------
+##[CRC Cards(download)](https://github.com/CMPUT301W23T23/QRAPP/files/10717528/CRC.Cards.pdf) 
 ----------------------------------------------------------------------------
 ### [Intent Testing](https://github.com/CMPUT301W23T23/QRAPP/tree/main/app/src/androidTest/java/com/example/qrapp)
 ----------------------------------------------------------------------------
