@@ -10,7 +10,7 @@
 ----------------------------------------------------------------------------
 ### [JavaDocs](https://github.com/CMPUT301W23T23/QRAPP/tree/main/doc/Javadocs)
 ----------------------------------------------------------------------------
-### [Classes & Objects](file:///C:/Users/User/Documents/GitHub/QRAPP/doc/Javadocs/allclasses.html)
+### [Classes & Objects]()
 ----------------------------------------------------------------------------
 ### [doc](https://github.com/CMPUT301W23T23/QRAPP/blob/main/doc/CRC%20Cards.pdf)
 ![](https://user-images.githubusercontent.com/105598502/218358965-773f3b72-e2f5-46e9-b8ba-eaa67eb78d9d.png)![](https://user-images.githubusercontent.com/105598502/218358988-bc846663-4a7a-43d7-bb09-cf2a2eaf278a.png)
