@@ -9,3 +9,17 @@
 
 ### Feb 09_ QRapp - MM[3]
 [Feb 09_ QRapp - Meeting Minutes[3].pdf](https://github.com/CMPUT301W23T23/QRAPP/files/10713004/Feb.09_.QRapp.-.Meeting.Minutes.3.pdf)
+
+### Feb 16_ QRapp - MM[4]
+[Feb 16_ QRapp - Meeting Minutes[4].pdf](https://github.com/CMPUT301W23T23/QRAPP/files/10962232/Feb.16_.QRapp.-.Meeting.Minutes.4.1.pdf)
+
+### Mar 02_ QRapp - MM[5]
+[Mar 02_ QRapp - Meeting Minutes[5].pdf](https://github.com/CMPUT301W23T23/QRAPP/files/10962231/Mar.02_.QRapp.-.Meeting.Minutes.5.1.pdf)
+
+### Mar 09_ QRapp - MM[6]
+[Mar 09_ QRapp - Meeting Minutes[6] (1).pdf](https://github.com/CMPUT301W23T23/QRAPP/files/10962234/Mar.09_.QRapp.-.Meeting.Minutes.6.1.pdf)
+
+
+
+
+
