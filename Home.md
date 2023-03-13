@@ -63,7 +63,7 @@ Players can see on a map local QR codes that other players have scanned.
 
 [Test Cases[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Oriented-Design)
 
-[Demo[0]](https://github.com/orgs/CMPUT301W23T23/projects/3)
+[Demo[0]](https://github.com/CMPUT301W23T23/QRAPP/releases)
 
 Git Updated
 
