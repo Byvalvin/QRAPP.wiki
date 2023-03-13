@@ -33,7 +33,7 @@ Players can see on a map local QR codes that other players have scanned.
 
 ---
 ## Preparation == Project Part 2
- [Product Backlog[0]](https://github.com/CMPUT301W23T23/QRAPP/issues)
+ [Product Backlog[0]](https://github.com/orgs/CMPUT301W23T23/projects/3)
 
  [UI MockUp Design[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UI-MockUp-Design)
 
