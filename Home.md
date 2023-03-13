@@ -63,7 +63,7 @@ Code Documentation[0]
 
 Test Cases[0]
 
-Demo[0]
+[Demo[0]](https://github.com/orgs/CMPUT301W23T23/projects/3)
 
 Git Updated
 
