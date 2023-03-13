@@ -8,7 +8,7 @@
 ----------------------------------------------------------------------------
 ### [Unit Testing](https://github.com/CMPUT301W23T23/QRAPP/tree/main/app/src/test/java/com/example/qrapp)
 ----------------------------------------------------------------------------
-### [JavaDocs]()
+### [JavaDocs](https://github.com/CMPUT301W23T23/QRAPP/tree/main/doc/Javadocs)
 ----------------------------------------------------------------------------
 ### [Classes & Objects](file:///C:/Users/User/Documents/GitHub/QRAPP/doc/Javadocs/allclasses.html)
 ----------------------------------------------------------------------------
