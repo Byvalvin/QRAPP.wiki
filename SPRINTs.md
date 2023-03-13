@@ -66,6 +66,8 @@ Full-App XML creation/editing
 
 ## Evan
 
+Search QRcode <-> Search Player
+
 Search/QRCodes Page
 
 Integration of Search/QR Codes and QR Code Database
@@ -82,10 +84,14 @@ Search Fragment Test
 
 Search Fragment JavaDoc
 
+Full Search Fragment Functionality, Testing & Maintenance
+
 
 ## Will
 
 Full-App UML Diagram
+
+Search QRcode <-> Search Player
 
 Search/Players Layout and Display
 
@@ -99,5 +105,6 @@ Player JavaDoc
 
 Player Profile Layout and Display
 
-Full Search Fragment Functionality & Maintenance
+Full Search Fragment Functionality, Testing & Maintenance
+
 
