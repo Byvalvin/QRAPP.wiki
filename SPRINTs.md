@@ -28,7 +28,7 @@ Picture Activity Function
 
 ## Daniel
 
-App Navigation Bar Layout and Flow
+App Navigation Bar Layout and Navigation
 
 Hashing to Unique name and face for QR Codes
 
@@ -57,7 +57,9 @@ MYProfile JavaDoc
 
 
 ## Hamza
-Full-App Design and Layout
+Full-App Layout
+
+Full-App Design
 
 App Design Maintenance and Management
 
