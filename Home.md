@@ -47,7 +47,7 @@ Players can see on a map local QR codes that other players have scanned.
 ## (1/2)-way == Project Part 3
 [Feedback(Part 2)](https://github.com/CMPUT301W23T23/QRAPP/wiki/Feedback)
 
-Prototype Code-Base[0]
+[Prototype Code-Base[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping)
 
 Code Documentation[0]
 
@@ -63,7 +63,7 @@ Code Documentation[0]
 
 Test Cases[0]
 
-[Prototype Demo[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping)
+Demo[0]
 
 Git Updated
 
@@ -88,7 +88,7 @@ Code Documentation[n-1]
 
 Test Cases[n-1]
 
-[Prototype Demo[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping)
+Demo[n-1]
 
 Git Updated
 
