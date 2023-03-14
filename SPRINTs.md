@@ -1,5 +1,5 @@
 # 1
-## Mohamed
+## Mohammed
 Scan Activity Testing
 
 Scan Activity JavaDoc
