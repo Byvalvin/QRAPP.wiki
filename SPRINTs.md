@@ -1,112 +1,112 @@
 # 1
 ## Mohammed
-Scan Activity Testing
+> Scan Activity Testing
 
-Scan Activity JavaDoc
+> Scan Activity JavaDoc
 
-Results Activity Test
+> Results Activity Test
 
-Results Activity JavaDoc
+> Results Activity JavaDoc
 
-Hashing to Unique name and face for QR Codes
+> Hashing to Unique name and face for QR Codes
 
-Scoring System
+> Scoring System
 
-Scan Functionality
+> Scan Functionality
 
-Scan->Results->MainFeed
+> Scan->Results->MainFeed
 
-Scan->Results->Picture->MainFeed
+> Scan->Results->Picture->MainFeed
 
-Integration of Scan with QRCode Database
+> Integration of Scan with QRCode Database
 
-Integration of unique name and face of QR Code to QR Code Database(No duplication)
+> Integration of unique name and face of QR Code to QR Code Database(No duplication)
 
-Picture Activity Function
+> Picture Activity Function
 
 
 
 ## Daniel
 
-App Navigation Bar Layout and Navigation
+> App Navigation Bar Layout and Navigation
 
-Hashing to Unique name and face for QR Codes
+> Hashing to Unique name and face for QR Codes
 
-Wiki Update and Maintenance
+> Wiki Update and Maintenance
 
-Accessing Maps API
+> Accessing Maps API
 
 
 ## James
-App Databases Creation and Management
+> App Databases Creation and Management
 
-MYProfile Activity Layout
+> MYProfile Activity Layout
 
-MYProfile stats and display live updates
+> MYProfile stats and display live updates
 
-MYProfile -> Player QR Codes
+> MYProfile -> Player QR Codes
 
-MYProfile -> MainFeed
+> MYProfile -> MainFeed
 
-Integration of MYProfile and Player Database
+> Integration of MYProfile and Player Database
 
-MYProfile Activity Testing
+> MYProfile Activity Testing
 
-MYProfile JavaDoc
+> MYProfile JavaDoc
 
 
 
 ## Hamza
-Full-App Layout
+> Full-App Layout
 
-Full-App Design
+> Full-App Design
 
-App Design Maintenance and Management
+> App Design Maintenance and Management
 
-Full-App XML creation/editing
+> Full-App XML creation/editing
 
 
 ## Evan
 
-Search QRcode <-> Search Player
+> Search QRcode <-> Search Player
 
-Search/QRCodes Page
+> Search/QRCodes Page
 
-Integration of Search/QR Codes and QR Code Database
+> Integration of Search/QR Codes and QR Code Database
 
-Player Login
+> Player Login
 
-Integration of Player Login and Player Database
+> Integration of Player Login and Player Database
 
-Player Login Test
+> Player Login Test
 
-Player Login JavaDoc
+> Player Login JavaDoc
 
-Search Fragment Test
+> Search Fragment Test
 
-Search Fragment JavaDoc
+> Search Fragment JavaDoc
 
-Full Search Fragment Functionality, Testing & Maintenance
+> Full Search Fragment Functionality, Testing & Maintenance
 
 
 ## Will
 
-Full-App UML Diagram
+> Full-App UML Diagram
 
-Search QRcode <-> Search Player
+> Search QRcode <-> Search Player
 
-Search/Players Layout and Display
+> Search/Players Layout and Display
 
-Search Player Function
+> Search Player Function
 
-Integration of Search/Players and Player Database
+> Integration of Search/Players and Player Database
 
-Player Test
+> Player Test
 
-Player JavaDoc
+> Player JavaDoc
 
-Player Profile Layout and Display
+> Player Profile Layout and Display
 
-Full Search Fragment Functionality, Testing & Maintenance
+> Full Search Fragment Functionality, Testing & Maintenance
 
 
