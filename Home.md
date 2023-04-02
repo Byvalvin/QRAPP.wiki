@@ -53,7 +53,7 @@ Players can see on a map local QR codes that other players have scanned.
 
 [Product Backlog[1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog)
 
-[Sprint Planning & Reviews[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/SPRINTs)
+[Sprint Planning & Reviews[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/SPRINTs#1)
 
 [UML Diagram[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UML)
 
