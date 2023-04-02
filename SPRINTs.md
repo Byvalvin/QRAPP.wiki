@@ -4,25 +4,25 @@
 
 * Scan Activity JavaDoc
 
-> Results Activity Test
+* Results Activity Test
 
-> Results Activity JavaDoc
+* Results Activity JavaDoc
 
-> Hashing to Unique name and face for QR Codes
+* Hashing to Unique name and face for QR Codes
 
-> Scoring System
+* Scoring System
 
-> Scan Functionality
+* Scan Functionality
 
-> Scan->Results->MainFeed
+* Scan->Results->MainFeed
 
-> Scan->Results->Picture->MainFeed
+* Scan->Results->Picture->MainFeed
 
-> Integration of Scan with QRCode Database
+* Integration of Scan with QRCode Database
 
-> Integration of unique name and face of QR Code to QR Code Database(No duplication)
+* Integration of unique name and face of QR Code to QR Code Database(No duplication)
 
-> Picture Activity Function
+* Picture Activity Function
 
 
 
