@@ -36,7 +36,7 @@
 
 * Accessing Maps API
 
-
+---
 > James
 * App Databases Creation and Management
 
@@ -55,7 +55,7 @@
 * MYProfile JavaDoc
 
 
-
+---
 > Hamza
 * Full-App Layout
 
@@ -65,7 +65,7 @@
 
 * Full-App XML creation/editing
 
-
+---
 > Evan
 * Search QRcode <-> Search Player
 
@@ -87,7 +87,7 @@
 
 * Full Search Fragment Functionality, Testing & Maintenance
 
-
+---
 > Will
 
 * Full-App UML Diagram
