@@ -4,4 +4,4 @@
 > [release[0]]()
 
 ### [Product Backlog[n-1]](https://github.com/orgs/CMPUT301W23T23/projects/3/views/1?pane=issue&itemId=20208966)
-> [release[n-1]]()
+> [release[m-1]]()
