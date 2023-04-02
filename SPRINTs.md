@@ -26,87 +26,86 @@
 
 
 
-## Daniel
+> Daniel
 
-> App Navigation Bar Layout and Navigation
+* App Navigation Bar Layout and Navigation
 
-> Hashing to Unique name and face for QR Codes
+* Hashing to Unique name and face for QR Codes
 
-> Wiki Update and Maintenance
+* Wiki Update and Maintenance
 
-> Accessing Maps API
-
-
-## James
-> App Databases Creation and Management
-
-> MYProfile Activity Layout
-
-> MYProfile stats and display live updates
-
-> MYProfile -> Player QR Codes
-
-> MYProfile -> MainFeed
-
-> Integration of MYProfile and Player Database
-
-> MYProfile Activity Testing
-
-> MYProfile JavaDoc
+* Accessing Maps API
 
 
+> James
+* App Databases Creation and Management
 
-## Hamza
-> Full-App Layout
+* MYProfile Activity Layout
 
-> Full-App Design
+* MYProfile stats and display live updates
 
-> App Design Maintenance and Management
+* MYProfile -> Player QR Codes
 
-> Full-App XML creation/editing
+* MYProfile -> MainFeed
 
+* Integration of MYProfile and Player Database
 
-## Evan
+* MYProfile Activity Testing
 
-> Search QRcode <-> Search Player
-
-> Search/QRCodes Page
-
-> Integration of Search/QR Codes and QR Code Database
-
-> Player Login
-
-> Integration of Player Login and Player Database
-
-> Player Login Test
-
-> Player Login JavaDoc
-
-> Search Fragment Test
-
-> Search Fragment JavaDoc
-
-> Full Search Fragment Functionality, Testing & Maintenance
+* MYProfile JavaDoc
 
 
-## Will
 
-> Full-App UML Diagram
+> Hamza
+* Full-App Layout
 
-> Search QRcode <-> Search Player
+* Full-App Design
 
-> Search/Players Layout and Display
+* App Design Maintenance and Management
 
-> Search Player Function
+* Full-App XML creation/editing
 
-> Integration of Search/Players and Player Database
 
-> Player Test
+> Evan
+* Search QRcode <-> Search Player
 
-> Player JavaDoc
+* Search/QRCodes Page
 
-> Player Profile Layout and Display
+* Integration of Search/QR Codes and QR Code Database
 
-> Full Search Fragment Functionality, Testing & Maintenance
+* Player Login
+
+* Integration of Player Login and Player Database
+
+* Player Login Test
+
+* Player Login JavaDoc
+
+* Search Fragment Test
+
+* Search Fragment JavaDoc
+
+* Full Search Fragment Functionality, Testing & Maintenance
+
+
+> Will
+
+* Full-App UML Diagram
+
+* Search QRcode <-> Search Player
+
+* Search/Players Layout and Display
+
+* Search Player Function
+
+* Integration of Search/Players and Player Database
+
+* Player Test
+
+* Player JavaDoc
+
+* Player Profile Layout and Display
+
+* Full Search Fragment Functionality, Testing & Maintenance
 
 
