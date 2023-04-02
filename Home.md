@@ -78,7 +78,7 @@ Git Updated
 
 [Product Backlog[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog)
 
-[Sprint Planning & Reviews[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/SPRINTs)
+[Sprint Planning & Reviews[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/SPRINTs#2)
 
 [UML Diagram[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UML)
 
