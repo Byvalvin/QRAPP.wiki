@@ -72,9 +72,9 @@ Git Updated
 
 [Feedback(Part 3)](https://github.com/CMPUT301W23T23/QRAPP/wiki/Feedback)
 
-Prototype Code-Base[n-1](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping)
+[Prototype Code-Base[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping)
 
-Code Documentation[n-1](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Oriented-Design)
+[Code Documentation[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Oriented-Design)
 
 [Product Backlog[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog)
 
@@ -86,7 +86,7 @@ Code Documentation[n-1](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Orie
 
 [StoryBoard Sequences[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Storyboarding)
 
-Test Cases[n-1](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Oriented-Design)
+[Test Cases[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Oriented-Design)
 
 Demo[n-1]
 
