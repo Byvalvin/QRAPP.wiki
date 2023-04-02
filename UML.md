@@ -4,3 +4,4 @@
 
 ![QRAPP_UML_Class_Diagram](https://user-images.githubusercontent.com/105598502/224679322-d78b002d-4acc-468e-9a16-ba2ba38bf871.png)
 
+<!--https://app.diagrams.net/#G12G6BFd7Q2z_SpLfMyYw94oWCsqeQq7qc-->
