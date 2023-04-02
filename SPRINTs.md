@@ -25,7 +25,7 @@
 * Picture Activity Function
 
 
-
+---
 > Daniel
 
 * App Navigation Bar Layout and Navigation
