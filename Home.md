@@ -88,7 +88,7 @@ Git Updated
 
 [Test Cases[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Oriented-Design)
 
-[Final Demo[n-1]](https://github.com/CMPUT301W23T23/QRAPP/releases/tag/FinalRelease)
+[Final Demo[n-1]](https://github.com/CMPUT301W23T23/QRAPP/releases/tag/FinalRelease2)
 
 Git Updated
 
