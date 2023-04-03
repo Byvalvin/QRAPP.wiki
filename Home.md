@@ -57,7 +57,7 @@ Players can see on a map local QR codes that other players have scanned.
 
 [UML Diagram[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UML)
 
-[UI MockUp Design[1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UI-MockUp-Design)
+[UI MockUp Design[1]](https://github.com/CMPUT301W23T23/QRAPP/blob/main/doc/MockDesign%202.0.pdf)
 
 [StoryBoard Sequences[1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Storyboarding)
 
