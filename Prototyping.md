@@ -3,4 +3,4 @@
 
 
 ### 2. [Prototype n-1: Final Prototype](https://github.com/CMPUT301W23T23/QRAPP/tree/main/app)
->[Final Release](https://github.com/CMPUT301W23T23/QRAPP/releases/tag/FinalRelease)
+>[Final Release](https://github.com/CMPUT301W23T23/QRAPP/releases/tag/FinalRelease2)
