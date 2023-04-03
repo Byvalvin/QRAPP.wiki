@@ -7,7 +7,7 @@
 ----------------------------------------------------------------------------
 ### [JavaDocs](https://github.com/CMPUT301W23T23/QRAPP/tree/main/doc/Javadocs)
 ----------------------------------------------------------------------------
-### [Classes & Objects]()
+### [Classes & Objects](https://github.com/CMPUT301W23T23/QRAPP/tree/main/app/src/main/java/com/example/qrapp)
 ----------------------------------------------------------------------------
 ### [doc](https://github.com/CMPUT301W23T23/QRAPP/tree/main/doc)
 ----------------------------------------------------------------------------
