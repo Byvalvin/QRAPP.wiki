@@ -118,6 +118,8 @@
 * Update JavaDocs
 * Review/Update UML
 * ScannedBy Testing
+* Using scrcpy for demonstration
+* Connecting App to projector
 ---
 
 > Daniel
@@ -135,6 +137,7 @@
 * Players can view the QR codes they have scanned in their account
 * Players can remove the QR codes they have scanned from their account
 * Players can view other players QR codes
+* Scanned QRCodes Testing
 ---
 
 > Hamza
