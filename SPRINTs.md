@@ -115,15 +115,34 @@
 ---
 
 > Daniel
+* Map Page
+* Score Leaderboard
+* Local Leaderboard
+* Leaderboard JavaDocs
+* Update MockUp Design
+* Update StoryBoard
+* Update Wiki
 ---
 
 > James
 ---
 
 > Hamza
+* User Interface and Design for all Leaderboards
+* Sum Leaderboard
+* Count Leaderboard
+* Player Ranking Testing
+* General UI adjustments throughout the app,
+* Handle UI related bugs and display
+* Update UML for Rank related objects
 ---
 
 > Evan
+* Comment functionality
+* Updated Database to handle Comments related queries and objects
+* Updated UML for Comments related objects
+* Comments JavaDocs
+* Comments Testing
 ---
 
 > Will
