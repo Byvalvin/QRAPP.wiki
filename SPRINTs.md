@@ -114,6 +114,10 @@
 > Mohammed
 * Players can view other players that have scanned a particular QR code
 * Players can view the number of players that have scanned a particular QR Code
+* Code Comments and Documentation
+* Update JavaDocs
+* Review/Update UML
+* ScannedBy Testing
 ---
 
 > Daniel
