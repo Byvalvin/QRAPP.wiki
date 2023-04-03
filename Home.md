@@ -72,7 +72,7 @@ Git Updated
 
 [Feedback(Part 3)](https://github.com/CMPUT301W23T23/QRAPP/wiki/Feedback#feedbackpart-3)
 
-[Prototype Code-Base[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping)
+[Prototype Code-Base[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping#2-prototype-n-1-final-prototype)
 
 [Code Documentation[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Oriented-Design)
 
