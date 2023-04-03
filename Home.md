@@ -55,7 +55,7 @@ Players can see on a map local QR codes that other players have scanned.
 
 [Sprint Planning & Reviews[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/SPRINTs#1)
 
-[UML Diagram[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/UML)
+[UML Diagram[0]](https://github.com/CMPUT301W23T23/QRAPP/blob/main/doc/QRAPP_UML_Class_Diagram.pdf)
 
 [UI MockUp Design[1]](https://github.com/CMPUT301W23T23/QRAPP/blob/main/doc/MockDesign%202.0.pdf)
 
