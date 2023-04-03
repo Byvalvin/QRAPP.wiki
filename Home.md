@@ -37,7 +37,7 @@ Players can see on a map local QR codes that other players have scanned.
 
  [UI MockUp Design[0]](https://github.com/CMPUT301W23T23/QRAPP/blob/main/doc/Mock.Design.-.QRAPP%20(1).pdf)
 
- [StoryBoard Sequences[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Storyboarding)
+ [StoryBoard Sequences[0]](https://github.com/CMPUT301W23T23/QRAPP/blob/main/doc/Diagram.-.QRAPP.pdf)
  
  [CRC-Cards](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Oriented-Design)
 
