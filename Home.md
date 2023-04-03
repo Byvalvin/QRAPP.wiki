@@ -47,7 +47,7 @@ Players can see on a map local QR codes that other players have scanned.
 ## (1/2)-way == Project Part 3
 [Feedback(Part 2)](https://github.com/CMPUT301W23T23/QRAPP/wiki/Feedback#feedbackpart-2)
 
-[Prototype Code-Base[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping)
+[Prototype Code-Base[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Prototyping#1-prototype-0-12-way-prototype)
 
 [Code Documentation[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Oriented-Design)
 
