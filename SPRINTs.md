@@ -112,6 +112,8 @@
 
 # 2
 > Mohammed
+* Players can view other players that have scanned a particular QR code
+* Players can view the number of players that have scanned a particular QR Code
 ---
 
 > Daniel
@@ -125,6 +127,10 @@
 ---
 
 > James
+* View Scanned QR codes functionality
+* Players can view the QR codes they have scanned in their account
+* Players can remove the QR codes they have scanned from their account
+* Players can view other players QR codes
 ---
 
 > Hamza
@@ -146,6 +152,12 @@
 ---
 
 > Will
+* Updated Player Profile
+* Player can view a set of app-related stats on their Profile page
+* Estimating the highest unique QR code that a player has scanned
+* Updated UML for Player Profile
+* Review/Update UML
+* Update Player Profile JavaDocs
 ---
 
 
