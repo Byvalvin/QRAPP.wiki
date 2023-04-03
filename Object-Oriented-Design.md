@@ -1,5 +1,5 @@
 ### [UML Class Diagram](https://github.com/CMPUT301W23T23/QRAPP/wiki/UML)
-> [UML_Class_Diagram(download)](https://github.com/CMPUT301W23T23/QRAPP/files/10961812/QRAPP_UML_Class_Diagram.pdf)
+> [UML_Class_Diagram(download)](https://github.com/CMPUT301W23T23/QRAPP/files/11142732/UML.2.0.pdf)
 ----------------------------------------------------------------------------
 ### [Intent Testing](https://github.com/CMPUT301W23T23/QRAPP/tree/main/app/src/androidTest/java/com/example/qrapp)
 ----------------------------------------------------------------------------
