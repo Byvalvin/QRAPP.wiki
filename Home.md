@@ -76,7 +76,7 @@ Git Updated
 
 [Code Documentation[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Oriented-Design)
 
-[Product Backlog[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog#product-backlog2)
+[Product Backlog[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog#product-backlogn-1)
 
 [Sprint Planning & Reviews[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/SPRINTs#2)
 
