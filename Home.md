@@ -51,7 +51,7 @@ Players can see on a map local QR codes that other players have scanned.
 
 [Code Documentation[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Oriented-Design)
 
-[Product Backlog[1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog)
+[Product Backlog[1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog#product-backlog1)
 
 [Sprint Planning & Reviews[0]](https://github.com/CMPUT301W23T23/QRAPP/wiki/SPRINTs#1)
 
@@ -76,7 +76,7 @@ Git Updated
 
 [Code Documentation[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Object-Oriented-Design)
 
-[Product Backlog[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog)
+[Product Backlog[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/Product-BackLog#product-backlog2)
 
 [Sprint Planning & Reviews[n-1]](https://github.com/CMPUT301W23T23/QRAPP/wiki/SPRINTs#2)
 
