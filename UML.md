@@ -1,4 +1,4 @@
-## [Class Diagram(download)](https://github.com/CMPUT301W23T23/QRAPP/files/10956383/QRAPP_UML_Class_Diagram.pdf)
+## [Class Diagram(download)](https://github.com/CMPUT301W23T23/QRAPP/files/11141581/UML.2.0.pdf)
 
 ## [doc](https://github.com/CMPUT301W23T23/QRAPP/blob/main/doc/UML%202.0.png)
 
